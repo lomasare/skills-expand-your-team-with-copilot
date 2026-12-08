@@ -24,6 +24,22 @@ def init_database():
     if activities_collection.count_documents({}) == 0:
         for name, details in initial_activities.items():
             activities_collection.insert_one({"_id": name, **details})
+
+    activities_collection.update_one(
+        {"_id": "Manga Maniacs"},
+        {
+            "$set": {
+                "schedule": initial_activities["Manga Maniacs"]["schedule"],
+                "schedule_details": initial_activities["Manga Maniacs"]["schedule_details"],
+                "max_participants": initial_activities["Manga Maniacs"]["max_participants"]
+            },
+            "$setOnInsert": {
+                "description": initial_activities["Manga Maniacs"]["description"],
+                "participants": initial_activities["Manga Maniacs"]["participants"]
+            }
+        },
+        upsert=True
+    )
             
     # Initialize teacher accounts if empty
     if teachers_collection.count_documents({}) == 0:
@@ -32,6 +48,16 @@ def init_database():
 
 # Initial database if empty
 initial_activities = {
+    "Manga Maniacs": {
+        "description": "Dive into the vibrant worlds of Japanese manga! Discover unforgettable characters, epic adventures, and stories that leap off the page.",
+        "schedule": "Tuesdays at 5pm",
+        "schedule_details": {
+            "days": ["Tuesday"],
+            "start_time": "17:00"
+        },
+        "max_participants": 25,
+        "participants": []
+    },
     "Chess Club": {
         "description": "Learn strategies and compete in chess tournaments",
         "schedule": "Mondays and Fridays, 3:15 PM - 4:45 PM",
@@ -186,4 +212,3 @@ initial_teachers = [
         "role": "admin"
     }
 ]
-
