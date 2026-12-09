@@ -6,6 +6,8 @@ A super simple website application that allows students to view and sign up for 
 
 - View all available extracurricular activities
 - Sign up for activities
+- Use **Dark mode** in the top-right corner to turn the dark theme on or off.
+  Your choice is remembered on this browser when browser storage is available.
 
 Activities can optionally include a `difficulty` field with the value
 `Beginner`, `Intermediate`, or `Advanced`. Leave it out for activities open
