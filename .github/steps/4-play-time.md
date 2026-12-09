@@ -79,6 +79,7 @@ With the Agents panel, you can quickly assign multiple tasks issues, track their
 
 > [!IMPORTANT]
 > Make sure you merged the `prepare-environment` branch from the previous step before proceeding.
+> Also finish and merge any Step 2 or recovery pull requests before completing Step 3. Once Step 4 is enabled, closing any pull request targeting `main` except one from `prepare-environment` triggers the final review, even without a merge. Avoid closing unrelated pull requests until you have completed the activities below.
 
 Let's get you familiarized with the Agents panel! This is always available so it is a great way to assign an idea to Copilot, regardless of what project you are currently on.
 

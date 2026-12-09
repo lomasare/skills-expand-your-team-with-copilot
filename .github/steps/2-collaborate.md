@@ -120,6 +120,9 @@ Now that Copilot has finished its working session, let's review its work and pro
 
    <img width="300" alt="submit-pr-review" src="https://github.com/lomasare/skills-expand-your-team-with-copilot/blob/main/.github/images/submit-pr-review.png?raw=true" />
 
+   > [!IMPORTANT]
+   > Submitting this review is what triggers Mona to post Step 3. Finish the remaining activities below and merge this pull request before starting Step 3, even if its instructions have already appeared.
+
 1. After a moment, Copilot will start working on your requested changes in a new Copilot session. Click the new **View session** button that will appear in the pull request timeline.
 
    <img width="600" alt="copilot-working-on-review" src="https://github.com/lomasare/skills-expand-your-team-with-copilot/blob/main/.github/images/copilot-working-on-review.png?raw=true" />
@@ -148,7 +151,7 @@ Now that Copilot has finished its working session, let's review its work and pro
 
 1. Return to the Pull Request **Conversation** tab. At the bottom, click the **Ready to Review** button, then the **Merge pull request** button, and confirm.
 
-1. With the pull request merged, Mona should be checking our work. Give her a moment to respond with the next lesson.
+1. With the pull request merged, continue to Step 3, which Mona posts after your submitted review.
 
 <details>
 <summary>Having trouble? 🤷</summary><br/>
@@ -156,6 +159,8 @@ Now that Copilot has finished its working session, let's review its work and pro
 If you don't get feedback, here are some things to check:
 
 - Make sure your reviews include `@copilot` mention
-- To progress to the next step in this lab you need to merge the pull request!
+- To trigger Step 3, submit a pull request review using **Submit Review**; merging alone does not trigger it.
+- If your original pull request is already merged and Step 3 has not appeared, use a new pull request targeting `main` (such as the exercise-instructions fix), then submit a review on it. A regular conversation comment is not a submitted review. Finish and merge that pull request before working on Step 3.
+- If Step 3 still does not appear, check the **Step 2** run in the **Actions** tab for errors.
 
 </details>
