@@ -594,6 +594,12 @@ input {
   border-color: var(--primary-dark);
 }
 
+:root[data-theme="dark"] .category-filter.active,
+:root[data-theme="dark"] .day-filter.active,
+:root[data-theme="dark"] .time-filter.active {
+  border-color: var(--heading);
+}
+
 .category-filter:hover,
 .day-filter:hover,
 .time-filter:hover {
