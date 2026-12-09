@@ -13,3 +13,7 @@ The club meets Tuesdays at 5 PM and has space for 25 participants.
 ## Development Guide
 
 For detailed setup and development instructions, please refer to our [Development Guide](../docs/how-to-develop.md).
+
+## Contact
+
+No
